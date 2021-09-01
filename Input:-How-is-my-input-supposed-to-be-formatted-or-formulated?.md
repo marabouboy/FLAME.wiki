@@ -67,7 +67,7 @@ I will break down the input into four categories depending on how far you have p
    <p>
 <ul>
 <li> If you've already converted the input file into the prerequisite bed12 format, the input file is ready for FLAME
-<li> My recommendation is to first test the pipeline by running the program without any additional input files. Refer to the wiki-section regarding <a href="https://github.com/marabouboy/FLAME/wiki/Reference:-How-is-my-reference-supposed-to-be-formated%5C-formulated">reference creation and annotation</a>.
+<li> My recommendation is to first test the pipeline by running the program without any additional input files. Refer to the wiki-section regarding <a href="https://github.com/marabouboy/FLAME/wiki/Reference:-How-is-my-reference-supposed-to-be-formatted-or-formulated%3F">reference creation and annotation</a>.
 <ol>
 <li> FLAME function: <code> ./FLAME -I [Input.bed] -GTF [Reference.gtf]  </code>
 </ol>
