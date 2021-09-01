@@ -1,0 +1,31 @@
+# INPUT
+#### Input Additional Files: Short-read and/or fasta-reference
+#### This section is dedicated to explaining the additional files: short-read and/or fasta-reference.
+I will show
+I will show what type of reference files are accepted and examples of how the GTF files are required to be formatted/formulated
+
+<details>
+   <summary>1. GFF/.gff3 format:</summary>
+   <p> 
+<ul>
+<li> Most common gene annotation format is the <a href="https://m.ensembl.org/info/website/upload/gff3.html">GFF3</a> format. While being the most common format, FLAME requires a specific formating of the <a href="https://www.ensembl.org/info/website/upload/gff.html">GTF</a> format.
+<li> My recommendation is to download the annotation file for your organism through NCBI
+<img src="https://github.com/marabouboy/Assets/blob/main/GFF.png" alt="How to download the gff3-file for the conversion into GTF file">
+</ul>
+</p>
+</details>
+
+<details>
+   <summary>2. Conversion into GTF/.gtf format:</summary>
+   <p> 
+<ul>
+<li> While you could use another open-source or propreitary software when converting the GFF3-file into a GTF-file, the FLAME program is deigned with using the <a href="https://usegalaxy.org/">Galaxy web-based platform</a> in mind. Using the standardized format is planned to be integrated into the FLAME program.
+<li> My recommendation is to upload the GFF3 file into Galaxy
+<img src="https://github.com/marabouboy/Assets/blob/main/GalaxyInput.png" alt="How to upload data onto the Galaxy web-based platform">
+<li> Following uploading the GFF3 file, using the <code>gffread</code> function, with the important parameters highlighted in red:
+<img src="https://github.com/marabouboy/Assets/blob/main/GalaxyConversion.png" alt="How to convert GFF3 into GTF using the Galaxy web-based platform">
+<li> Ideally, your GTF annotation reference file should resemble or be formated like this:
+<img src="https://github.com/marabouboy/Assets/blob/main/GTF.png" alt="How the ideal GTF file for FLAME is formated">
+</ul>
+</p>
+</details>
