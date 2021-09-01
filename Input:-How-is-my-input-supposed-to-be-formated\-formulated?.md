@@ -57,7 +57,7 @@ I will break down the input into four categories depending on how far you have p
 <li> Complete command: <code> bedtools bamtobed -bed12 -i [Input.bam] > [Output.bed] </code>
 </ol>
 <li> Ideally, your BAM/.bam input file should have a formating similar to this:
-<img src="https://github.com/marabouboy/Assets/blob/main/BAM.png" alt="Example of Nanopore long-read sequencing reads">
+<img src="https://github.com/marabouboy/Assets/blob/main/BAM.png" alt="Example of Nanopore long-read aligned sequencing reads">
 </ul>
 </p>
 </details> 
@@ -67,14 +67,12 @@ I will break down the input into four categories depending on how far you have p
    <p>
 <ul>
 <li> If you've already converted the input file into the prerequisite bed12 format, the input file is ready for FLAME
-<li> My recommendation is to first test the pipeline by running the program without any additional input files. Refer to the section
+<li> My recommendation is to first test the pipeline by running the program without any additional input files. Refer to the wiki-section regarding <a href="https://github.com/marabouboy/FLAME/wiki/Reference:-How-is-my-reference-supposed-to-be-formated%5C-formulated">reference creation and annotation</a>.
 <ol>
-<li> bamtobed function: <code> bedtools bamtobed </code>
-<li> BED12 flag: <code> -bed12 </code>
-<li> Complete command: <code> bedtools bamtobed -bed12 -i [Input.bam] > [Output.bed] </code>
+<li> FLAME function: <code> ./FLAME -I [Input.bed] -GTF [Reference.gtf]  </code>
 </ol>
-<li> Ideally, your BAM/.bam input file should have a formating similar to this:
-<img src="https://github.com/marabouboy/Assets/blob/main/BAM.png" alt="Example of Nanopore long-read sequencing reads">
+<li> Ideally, your BED12/.bed input file should have a formating similar to this:
+<img src="https://github.com/marabouboy/Assets/blob/main/BED12.png" alt="Example of Nanopore long-read aligned sequencing reads, in bed12 format">
 </ul>
 </p>
 </details> 
