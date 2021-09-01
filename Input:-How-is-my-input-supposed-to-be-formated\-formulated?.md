@@ -33,7 +33,7 @@ I will break down the input into four categories depending on how far you have p
 </details> 
 
 <details>
-   <summary>2.5. Sam/.sam format:</summary>
+   <summary>2.5. SSA/.sam format:</summary>
    <p>
 <ul>
 <li> If you've aligned and/or are starting with the processed BAM/.bam aligned sequencing format, my recommendation is to sort and compress the sam-file into a bam-file. You can also optionally remove secondary reads and supplementary alignment as these reads may skew the results so as to enrich certain splice variants.
