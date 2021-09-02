@@ -76,14 +76,7 @@ I will break down each output that is possible to generate from FLAME. <br> Reme
    <summary>5. <code>[Prefix].PotentialSplice.tsv</code>:</summary>
    <p>
 <ul>
-<li> If you've aligned and/or are starting with the processed BAM/.bam aligned sequencing format, my recommendation is to convert the bam-file into a BED12/.bed12 format using <a href="https://bedtools.readthedocs.io/en/latest/">bedtools</a>, as this BED12-file is the main input for FLAME.
-<li> According to the developers of bedtools, the transformation into BED12 format requires the use of the bamtobed function and the bed12 flag.
-<ol>
-<li> bamtobed function: <code> bedtools bamtobed </code>
-<li> BED12 flag: <code> -bed12 </code>
-<li> Complete command: <code> bedtools bamtobed -bed12 -i [Input.bam] > [Output.bed] </code>
-</ol>
-<li> Ideally, your BAM/.bam input file should have a formating similar to this:
+<li> 
 <img src="https://github.com/marabouboy/Assets/blob/main/POTENTIALSPLICE.png" alt="<-----ERROR----->Example of Nanopore long-read aligned sequencing reads">
 </ul>
 </p>
@@ -112,12 +105,23 @@ I will break down each output that is possible to generate from FLAME. <br> Reme
 </details> 
 
 <details>
-   <summary>9. <code>[Prefix].RawRanges.tsv</code>:</summary>
+   <summary>8. <code>[Prefix].RawRanges.tsv</code>:</summary>
    <p>
 <ul>
 <li> ASDF
 <li> FDSA:
 <img src="https://github.com/marabouboy/Assets/blob/main/BED12.png" alt="<-----ERROR----->Example of Nanopore long-read aligned sequencing reads, in bed12 format">
+</ul>
+</p>
+</details> 
+
+<details>
+   <summary>9. <code>[Prefix].ShortreadSplice.tsv</code>:</summary>
+   <p>
+<ul>
+<li> ASDF
+<li> FDSA:
+<img src="https://github.com/marabouboy/Assets/blob/main/SHORTREADSPLICE.png" alt="<-----ERROR----->Example of Nanopore long-read aligned sequencing reads, in bed12 format">
 </ul>
 </p>
 </details> 
