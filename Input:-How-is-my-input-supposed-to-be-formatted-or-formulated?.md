@@ -27,7 +27,7 @@ I will break down the input into four categories depending on how far you have p
 <li> Complete command: <code> minimap2 -ax splice --secondary=no [Input.fastq] > [Output.sam] </code>
 </ol>
 <li> Ideally, your Fastq/.fq input file should have a formating similar to this:
-<img src="https://github.com/marabouboy/Assets/blob/main/FASTQ.png" alt="Example of Nanopore long-read sequencing reads">
+<img src="https://github.com/marabouboy/Assets/blob/main/FASTQ.png" alt="<-----ERROR----->Example of Nanopore long-read sequencing reads">
 </ul>
 </p>
 </details> 
@@ -57,7 +57,7 @@ I will break down the input into four categories depending on how far you have p
 <li> Complete command: <code> bedtools bamtobed -bed12 -i [Input.bam] > [Output.bed] </code>
 </ol>
 <li> Ideally, your BAM/.bam input file should have a formating similar to this:
-<img src="https://github.com/marabouboy/Assets/blob/main/BAM.png" alt="Example of Nanopore long-read aligned sequencing reads">
+<img src="https://github.com/marabouboy/Assets/blob/main/BAM.png" alt="<-----ERROR----->Example of Nanopore long-read aligned sequencing reads">
 </ul>
 </p>
 </details> 
@@ -72,7 +72,7 @@ I will break down the input into four categories depending on how far you have p
 <li> FLAME function: <code> ./FLAME -I [Input.bed] -GTF [Reference.gtf]  </code>
 </ol>
 <li> Ideally, your BED12/.bed input file should have a formating similar to this:
-<img src="https://github.com/marabouboy/Assets/blob/main/BED12.png" alt="Example of Nanopore long-read aligned sequencing reads, in bed12 format">
+<img src="https://github.com/marabouboy/Assets/blob/main/BED12.png" alt="<-----ERROR----->Example of Nanopore long-read aligned sequencing reads, in bed12 format">
 </ul>
 </p>
 </details> 
