@@ -1,3 +1,4 @@
+# Index
 <p>
 <ul>
 <li> <a href="https://github.com/marabouboy/FLAME/wiki/Input%3A-How-is-my-input-supposed-to-be-formatted-or-formulated%3F">1. Input - Input sequences: How is my input supposed to be formatted/formulated?</a>
