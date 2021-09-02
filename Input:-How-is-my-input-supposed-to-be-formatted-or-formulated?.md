@@ -1,4 +1,4 @@
-# INPUT
+# Input
 #### Input File: Bed12
 #### This section is dedicated to explaining the input, bed12.
 I will break down the input into four categories depending on how far you have proceeded in the bioinformatical analysis post-sequencing with either a MinION, a GridION, or a PromethION.
