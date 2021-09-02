@@ -99,3 +99,25 @@ I will break down each output that is possible to generate from FLAME. <br> Reme
 </ul>
 </p>
 </details> 
+
+<details>
+   <summary>7. <code>[Prefix].AdjacencyIncongruent.tsv</code>:</summary>
+   <p>
+<ul>
+<li> ASDF
+<li> FDSA:
+<img src="https://github.com/marabouboy/Assets/blob/main/BED12.png" alt="<-----ERROR----->Example of Nanopore long-read aligned sequencing reads, in bed12 format">
+</ul>
+</p>
+</details> 
+
+<details>
+   <summary>9. <code>[Prefix].RawRanges.tsv</code>:</summary>
+   <p>
+<ul>
+<li> ASDF
+<li> FDSA:
+<img src="https://github.com/marabouboy/Assets/blob/main/BED12.png" alt="<-----ERROR----->Example of Nanopore long-read aligned sequencing reads, in bed12 format">
+</ul>
+</p>
+</details> 
