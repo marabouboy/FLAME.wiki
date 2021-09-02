@@ -1,31 +1,29 @@
 # INPUT
 #### Input Additional Files: Short-read and/or fasta-reference
 #### This section is dedicated to explaining the additional files: short-read and/or fasta-reference.
-I will show
-I will show what type of reference files are accepted and examples of how the GTF files are required to be formatted/formulated
+Here I will show examples of how to format the additional files, most pertinent for our case, the short-read sequencing files and the fasta-reference.
 
 <details>
-   <summary>1. GFF/.gff3 format:</summary>
+   <summary>1. Short-read sequencing:</summary>
    <p> 
 <ul>
-<li> Most common gene annotation format is the <a href="https://m.ensembl.org/info/website/upload/gff3.html">GFF3</a> format. While being the most common format, FLAME requires a specific formating of the <a href="https://www.ensembl.org/info/website/upload/gff.html">GTF</a> format.
-<li> My recommendation is to download the annotation file for your organism through NCBI
-<img src="https://github.com/marabouboy/Assets/blob/main/GFF.png" alt="How to download the gff3-file for the conversion into GTF file">
+<li> Optionally, one can add short-read bulk RNA sequencing data and use it to confirm the existence of the splice site signals.
+<li> If this is desired, then the input file requires preprocessing to: align the raw sequencing reads; remove possible multi-alignment, supplementary reads, and secondary alignment. This preprocessing is similar to how the <a https://github.com/marabouboy/FLAME/wiki/Input:-How-is-my-input-supposed-to-be-formatted-or-formulated%3F">long-read sequencing input</a> under the Fastq and the SAM subsection.
+<li> Ideally, the input file is a compressed BAM-file (<code>[Short-read-Input.bam]</code>) formated as following:
+<img src="https://github.com/marabouboy/Assets/blob/main/ShortReadBAM.png" alt="<-----ERROR----->How to format the short-read sequencing data.">
 </ul>
 </p>
 </details>
 
 <details>
-   <summary>2. Conversion into GTF/.gtf format:</summary>
+   <summary>2. Fasta reference file:</summary>
    <p> 
 <ul>
-<li> While you could use another open-source or propreitary software when converting the GFF3-file into a GTF-file, the FLAME program is deigned with using the <a href="https://usegalaxy.org/">Galaxy web-based platform</a> in mind. Using the standardized format is planned to be integrated into the FLAME program.
-<li> My recommendation is to upload the GFF3 file into Galaxy
-<img src="https://github.com/marabouboy/Assets/blob/main/GalaxyInput.png" alt="How to upload data onto the Galaxy web-based platform">
-<li> Following uploading the GFF3 file, using the <code>gffread</code> function, with the important parameters highlighted in red:
-<img src="https://github.com/marabouboy/Assets/blob/main/GalaxyConversion.png" alt="How to convert GFF3 into GTF using the Galaxy web-based platform">
-<li> Ideally, your GTF annotation reference file should resemble or be formated like this:
-<img src="https://github.com/marabouboy/Assets/blob/main/GTF.png" alt="How the ideal GTF file for FLAME is formated">
+<li> Another additional option is to add the reference genome of your targeted organism for the detection of canonical GU/AG splice site dinucleotides.
+<li> My recommendation is to download the reference file from NCBI and have it in standard formating. Standard formating implies that the headers of the chromosomes/organisms are annotated through the use of the <code>\></code> ("more than") symbol while the nucleotide sequences themselves are approximately ~108 nucleotides long (105-110 nt):
+<img src="https://github.com/marabouboy/Assets/blob/main/FASTA1.png" alt="<-----ERROR----->How to format the reference fasta file">
+<li> If you want to use multichromosomal organism or an amalgamation reference fasta file containing the reference sequence for multiple organisms, then the header needs to be formated as following: <br>
+<img src="https://github.com/marabouboy/Assets/blob/main/FASTA2.png" alt="<-----ERROR-----> How to have multiple chromosomal/organism fasta reference file.">
 </ul>
 </p>
 </details>
