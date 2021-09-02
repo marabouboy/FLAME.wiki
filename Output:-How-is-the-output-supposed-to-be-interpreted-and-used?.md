@@ -13,51 +13,67 @@ I will break down each output that is possible to generate from FLAME. <br> Reme
 <ul>
 <li> The first column  will denote the internal naming system of FLAME. 
 <li> The second column will denote the exon chromosome/reference genome if one wishes for the implementation of FLAME in multi-chromosomal and/or multi-organism reference GTF file.
-<li>
+<li> The third column will denote the exon starting position.
+<li> The fourth column will denote the exon length.
+<li> the fifth column will denote the exon ending position.
 </ul>
 </p>
 </details>
 
 <details>
-   <summary>2. <code>[Prefix].Correct.bed</code> and <code>[Prefix].Faulty.bed</code>:</summary>
+   <summary>2. <code>[Prefix].Annotated.bed</code> and <code>[Prefix].Incongruent.bed</code>:</summary>
    <p> 
 <ul>
 <li> Both of the files are simply sorted and filtered versions of the input bed12 file. This file is mainly there if further independent analysis is required and the raw bed12 reads are necessary inputs for whichever software, program and/or script the user wants to use.
 <li> Due to the fact that these files are simple extractions, they should be very similar to the input files with examples given for the:
 <ul>
-<li> <code>[Prefix].Correct.bed</code>:
+<li> <code>[Prefix].Annotated.bed</code>:
 <img src="https://github.com/marabouboy/Assets/blob/main/CORRECT.png" alt="Example of the correct/annotated bed12 output.">
-<li> <code>[Prefix].Faulty.bed</code>
+<li> <code>[Prefix].Incongruent.bed</code>
 <img src="https://github.com/marabouboy/Assets/blob/main/FAULTY.png" alt="Example of Nanopore long-read sequencing reads">
 </ul>
 </p>
 </details>
 
 <details>
-   <summary>3. <code>[Prefix].CorrectTrans.bed</code> and <code>[Prefix].FaultyTrans.bed</code>:</summary>
+   <summary>3. <code>[Prefix].AnnotatedTrans.txt</code> and <code>[Prefix].IncongruentTrans.txt</code>:</summary>
    <p>
 <ul>
-<li> If you've basecalled and/or are starting with the raw Fastq/.fq sequencing format, my recommendation is to align the sequences and 
-<img src="https://github.com/marabouboy/Assets/blob/main/FASTQ.png" alt="Example of Nanopore long-read sequencing reads">
+<li> The files will looks slightly different dependent on if one uses the <code>[Prefix].AnnotatedTrans.txt</code> or <code>[Prefix].IncongruentTrans.txt</code>.
+<ul> 
+<li> If one uses the <code>[Prefix].AnnotatedTrans.txt</code> then each element (line) represent the combination of exons, of which the specifications can be found within the <code>[Prefix].Reference.txt</code>:
+<img src="https://github.com/marabouboy/Assets/blob/main/ANNOTATEDTRANS.png" alt="Example of translated annotated output">
+<li> If one uses the <code>[Prefix].IncongruentTrans.txt</code> then each element (line) represent the combination of exons, with the exeption when there is a number range, e.g. <code>134465 - 134472</code>. This represent the possible novel exon that does not conform with the established exons in the <code>[Prefix].Reference.txt</code>. 
+<img src="https://github.com/marabouboy/Assets/blob/main/INCONGRUENTTRANS.png" alt="Example of translated incongruent output">
 </ul>
 </p>
 </details> 
 
 <details>
-   <summary>2.5. SAM/.sam format:</summary>
+   <summary>4. <code>[Prefix].Annotated.tsv</code> and <code>[Prefix].IncongruentTrans.tsv</code>:</summary>
    <p>
 <ul>
-<li> If you've aligned and/or are starting with the processed BAM/.bam aligned sequencing format, my recommendation is to sort and compress the sam-file into a bam-file. You can also optionally remove secondary reads and supplementary alignment as these reads may skew the results so as to enrich certain splice variants.
-<ol>
-<li> Filtering of Secondary and Supplementary reads:<br/><code> awk '$2 != 2048 {print $0}' [Input-file.sam] | awk '$2 != 2064 {print $0}' > [Input-Output1.sam] </code>
-<li> Sorting and Compression of the reads:<br/> <code> <a href="http://www.htslib.org/">samtools</a> sort [Input-Output1.sam] > [Input-Output2.bam] </code>
-<li> Indexing of the file:<br/> <code> <a href="http://www.htslib.org/">samtools</a> index [Input-Output2.bam] </code>
+<li> The files will looks slightly different dependent on if one uses the <code>[Prefix].QuantAnnotated.tsv</code> or <code>[Prefix].QuantIncongruent.tsv</code>.
+<ul> 
+<li> If one uses the <code>[Prefix].QuantAnnotated.tsv</code> then each element (line) represent a splice variant permutation:
+<img src="https://github.com/marabouboy/Assets/blob/main/ANNOTATEDTRANS.png" alt="Example of translated annotated output">
+<ul>
+<li> The first column will denote the quantification count in absolute numbers of the splice variant permutation.
+<li> The second column will denote the length of the splice variant permutation which is based on the <code>[Prefix].Reference.txt</code>.
+<li> The third column will denote the number of exons that the selected specific splice variant permutation contains.
+<li> The fourth column will denote the isoform or combination of exons that constitute the specific splice variant permutation. This can then be translated with the <code>[Prefix].Reference.txt</code>.
+</ul>
+<li> If one uses the <code>[Prefix].QuantIncongruent.tsv</code> then the file is slightly more streamline as compared to its incongruent counterpart. Each element (line) represent the a splice variant permutation:
+<img src="https://github.com/marabouboy/Assets/blob/main/INCONGRUENTTRANS.png" alt="Example of translated incongruent output">
+<ul>
+<li> The first column will denote the quantification count in absolute numbers of the splice variant permutation.
+<li> The second column will denote the isoform or the combination of exons that constitute the specific splice variant permutation. A special note goes to the number range, e.g. <code>156464 - 156741</code>. This represents the possible novel exon that does not conform with the established exons in the <code>[Prefix].Reference.txt</code>. 
 </ul>
 </p>
 </details> 
 
 <details>
-   <summary>3. BAM/.bam format:</summary>
+   <summary>5. <code>[Prefix].PotentialSplice.tsv</code>:</summary>
    <p>
 <ul>
 <li> If you've aligned and/or are starting with the processed BAM/.bam aligned sequencing format, my recommendation is to convert the bam-file into a BED12/.bed12 format using <a href="https://bedtools.readthedocs.io/en/latest/">bedtools</a>, as this BED12-file is the main input for FLAME.
