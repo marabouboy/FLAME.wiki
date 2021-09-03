@@ -8,7 +8,7 @@ Here I will show examples of how to format the additional files, most pertinent 
    <p> 
 <ul>
 <li> Optionally, one can add short-read bulk RNA sequencing data and use it to confirm the existence of the splice site signals.
-<li> If this is desired, then the input file requires preprocessing to: align the raw sequencing reads; remove possible multi-alignment, supplementary reads, and secondary alignment. This preprocessing is similar to how the <a https://github.com/marabouboy/FLAME/wiki/Input:-How-is-my-input-supposed-to-be-formatted-or-formulated%3F">long-read sequencing input</a> under the Fastq and the SAM subsection.
+<li> If this is desired, then the input file requires preprocessing to: align the raw sequencing reads; remove possible multi-alignment, supplementary reads, and secondary alignment. This preprocessing is similar to how the <a href="https://github.com/marabouboy/FLAME/wiki/Input:-How-is-my-input-supposed-to-be-formatted-or-formulated%3F">long-read sequencing input</a> under the Fastq and the SAM subsection.
 <li> Ideally, the input file is a compressed BAM-file (<code>[Short-read-Input.bam]</code>) formated as following:
 <img src="https://github.com/marabouboy/Assets/blob/main/ShortReadBAM.png" alt="<-----ERROR----->How to format the short-read sequencing data.">
 </ul>
