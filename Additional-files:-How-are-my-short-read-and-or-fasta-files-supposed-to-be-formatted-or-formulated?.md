@@ -1,5 +1,5 @@
 # INPUT
-#### Input Additional Files: Short-read and/or fasta-reference
+#### Input Additional Files: BAM and/or FASTA
 #### This section is dedicated to explaining the additional files: short-read and/or fasta-reference.
 Here I will show examples of how to format the additional files, most pertinent for our case, the short-read sequencing files and the fasta-reference.
 
