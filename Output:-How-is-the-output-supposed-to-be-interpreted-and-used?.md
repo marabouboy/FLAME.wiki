@@ -136,9 +136,46 @@ This example also happens to have the highest value out of any exon connections,
    <summary>7. <code>[Prefix].AdjacencyIncongruent.tsv</code>:</summary>
    <p>
 <ul>
-<li> ASDF
-<li> FDSA:
-<img src="https://github.com/marabouboy/Assets/blob/main/BED12.png" alt="<-----ERROR----->Example of Nanopore long-read aligned sequencing reads, in bed12 format">
+<li> This <code>[Prefix].AdjacencyIncongruent.tsv</code> will try to explain the method in detecting novel splicing using said file. 
+<li> This section will be quite large as the manual determination of novel exons requires the use of two files, much in similar fashion as <code>[Prefix].AdjacencyAnnotated.tsv</code>. <br>
+However, where the annotation of exon connectivity is straightforward as the exons are already defined, the determination of novel exons requires a bit of decision making, dependent on multiple factors.
+<li> The original file will be a <code>.tsv</code>-file which one can open with MS Excel, google-docs, or however the user chooses to view matrices:
+<img src="https://github.com/marabouboy/Assets/blob/main/ADJACENCYINCONGRUENT1.png" alt="<-----ERROR----->Example of adjacency matrix for the incongruent reads, version 1, in .tsv format">
+<li> Some things to take note of is that this matrix will be quite large with a maximum cell dimension size of 401x401 cells as that is the theoretical limit in how many splice site that will be suggested using the 1% threshold.
+<li> What I have selected is a cell with the value <strong>2939</strong>, meaning that 2939 long-read has these approximate genomic positions.
+<li> To highlight the selected section and the important elements:
+<img src="https://github.com/marabouboy/Assets/blob/main/ADJACENCYINCONGRUENT2.png" alt="<-----ERROR----->Example of adjacency matrix for the incongruent reads, version 2, in .tsv format">
+<ul>
+<li> Highlight 1 denotes the selected cell with the aforementioned value of <strong>2939</strong>.
+<li> Highlight 2 denotes the splice donor position of the suggested novel exon (e.g. <strong>138392</strong>).
+<li> Highlight 3 denotes the splice acceptor position of the suggested novel exon (e.g. <strong>138478</strong>).
+<li> Highlight 4 denotes the section that will be cropped in order to more easily focus on the relevant section.
+</ul>
+<li> Lets take a closer look into the relevant section (Highlight 4)
+<img src="https://github.com/marabouboy/Assets/blob/main/ADJACENCYINCONGRUENT3.png" alt="<-----ERROR----->Example of adjacency matrix for the incongruent reads, version 3, in .tsv format">
+<li> Lets add the <code>[Prefix].PotentialSplice.tsv</code> file for easier determination of suggested novel exon as well as highlight the relevant sections:
+<img src="https://github.com/marabouboy/Assets/blob/main/ADJACENCYINCONGRUENT4.png" alt="<-----ERROR----->Example of adjacency matrix for the incongruent reads, version 4, in .tsv format">
+<ul>
+<li> Highlight 1 denotes all of the possible novel splice acceptor sites when using the selected (e.g. <strong>138392</strong>) splice donor site. <br>
+Note that there are multiple possible splice acceptor sites and this is what allows for the detection of more complex splicing patterns.
+<li> Highlight 2 denotes all of the possible novel splice donor sites when using the selected (e.g. <strong>138478</strong>) splice acceptor site. <br>
+Note that there are multiple possible splice donor sites and once again, this is what allows for the detection of more complex splicing patterns.
+<li> Highlight 3 denotes a section of the <code>[Prefix].PotentialSplice.tsv</code> file that are relevant in determining if the suggested splice donor site and splice acceptor site are canonical representing a possible novel exon. <br>
+Note that this highlight also includes the adjacent dinucleotide signal as well as the number of short-read sequencing support.
+</ul>
+<li> When using the logic that is layed out, the suggested novel exon is an exon that expands <strong>138392 <span>&#8211;</span> 138478</strong>.
+<li> However, this is where the additional input files comes into play:
+<ol> 
+<li> Suggested <u><strong>splice donor</strong></u> site (<strong>138392</strong>) is suggested to not have any adjacent canonical dinucleotide splice signal that is associated with <u><strong>splice donation</strong></u> (GU/GT) but does have an adjacent canonical dinucleotide <u><strong>splice acceptor signal</strong></u> (AG). 
+<li> However, there does seem to be 18 short-read sequences that support that this position.
+<li> Suggested <u><strong>splice acceptor</strong></u> site (<strong>138478</strong>) is suggested to not have any adjacent canonical dinucleotide splice signal that is associated with <u><strong>splice acceptance</strong></u> (AG) but does have an adjacent canonical dinucleotide <u><strong>splice donor signal</strong></u> (GU/GT).
+<li> However, there does not seem to be any short-read sequences that support this position.
+<li> Despite the lack of short-read support at the exact chosen splice acceptor position (<strong>138478</strong>), there does seem to be heavy short-read sequencing support at just two nucleotide downstream (<strong>138480</strong>) as well as having canonical dinucleotide <u><strong>splice acceptor signal</u></strong> (AG)
+</ol>
+<li> Based on the five aforementioned factors, it is more likely that that the true genomic position of the exon is at <strong>138392 <span>&#8211;</span> 138480</strong>.
+<li> However, do note that it is still slightly odd that the suggested <u><strong>splice donor</strong></u> site does not have any canonical dinucleotide associated with <u><strong>splice donation</strong></u> (GU/GT).
+<li> Using this sequence of logic, one can deduce a true novel exon.
+<li> While this could be automated for automatic detection and suggestion of novel exons, there are factors that require human interpretation and knowledge of ones data that cannot be standardized.
 </ul>
 </p>
 </details> 
