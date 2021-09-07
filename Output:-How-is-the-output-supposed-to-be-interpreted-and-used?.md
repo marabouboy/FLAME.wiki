@@ -89,7 +89,7 @@ This represents the possible novel exon that does not conform with the establish
 <li> The first column will denote the genomic/chromosomal position within your organism. <br>
 Do note that most of the position comes in sets of four positions, each increasing with the position with an increment of a single nucleotide. <br> 
 This is by design due to the variance function. <br> 
-The user needs to decide on which of the four positions is the most correct.
+The user needs to decide on which of the four positions is the most correct using this file in conjunction with the <code>[Prefix].AdjacencyIncongruent.tsv</code> file that will be explained later.
 <li> The second column will denote the number of individual nanopore long-read sequencing reads that are supporting the existence of the specific, potentially novel, splice site signal.
 <li> The third column will denote the percentage of supporting nanopore long-read sequencing reads as compared to <strong><ins>the total number of long-read sequencing reads that have been classified as inconguent</ins></strong> (<code>[Prefix].Incongruent.bed</code>). <br>
 Notice that in the example, there is no splice site signal that is below 1% as this is the standard percentage threshold. <br>
