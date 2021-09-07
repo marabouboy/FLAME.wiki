@@ -1,7 +1,8 @@
 # Output
 #### Output Files: Bed12, TSV, and TXT.
 #### This section is dedicated to explaining the outputs.
-I will break down each output that is possible to generate from FLAME. <br> Remember that **not** all outputs are mandatory and the output depends on the presence of various flags. <br> Most notably <code> -B [Shortread.bam] </code>, <code> -R [Reference.fasta] </code>, and <code> --verbose </code>. <br> Also, since the user can input any prefix for the output files, the term <code>[Prefix]</code> will denote the users choice of prefix.
+I will break down each output that is possible to generate from FLAME. <br> Remember that **not** all outputs are mandatory and the output depends on the presence of various flags. <br> Most notably <code>-B [Shortread.bam]</code>, <code>-R [Reference.fasta]</code>, and <code>--verbose</code>. <br> 
+Also, since the user can input any prefix for the output files, the term <code>[Prefix]</code> will denote the users choice of prefix.
 
 <details>
    <summary>1. <code>[Prefix].Reference.txt</code>:</summary>
@@ -15,7 +16,7 @@ I will break down each output that is possible to generate from FLAME. <br> Reme
 <li> The second column will denote the exon chromosome/reference genome if one wishes for the implementation of FLAME in multi-chromosomal and/or multi-organism reference GTF file.
 <li> The third column will denote the exon starting position.
 <li> The fourth column will denote the exon length.
-<li> the fifth column will denote the exon ending position.
+<li> The fifth column will denote the exon ending position.
 </ul>
 </p>
 </details>
