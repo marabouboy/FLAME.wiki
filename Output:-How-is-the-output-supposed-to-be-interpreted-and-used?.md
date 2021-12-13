@@ -10,7 +10,7 @@ Also, since the user can input any prefix for the output files, the term <code>[
 <ul>
 <li> This file is the standard output reference file that is produced when specifying the <code>--verbose</code> flag.
 <li> Due to the fact that these files are simple extractions, they should be very similar to the input files with examples given for the <code>[Prefix].Reference.txt</code>: <br>
-<img src="https://github.com/marabouboy/Assets/blob/main/OUTPUTREFERENCE.png" alt="<-----ERROR----->Example of the reference output.">
+<img src="https://github.com/marabouboy/FLAME/blob/main/Assets/OUTPUTREFERENCE.png" alt="<-----ERROR----->Example of the reference output.">
 <ul>
 <li> The first column  will denote the internal naming system of FLAME. 
 <li> The second column will denote the exon chromosome/reference genome if one wishes for the implementation of FLAME in multi-chromosomal and/or multi-organism reference GTF file.
@@ -30,9 +30,9 @@ This file is mainly there if further independent analysis is required and the ra
 <li> Due to the fact that these files are simple extractions, they should be very similar to the input files with examples given for the:
 <ul>
 <li> <code>[Prefix].Annotated.bed</code>:
-<img src="https://github.com/marabouboy/Assets/blob/main/CORRECT.png" alt="<-----ERROR----->Example of the correct/annotated bed12 output.">
+<img src="https://github.com/marabouboy/FLAME/blob/main/Assets/CORRECT.png" alt="<-----ERROR----->Example of the correct/annotated bed12 output.">
 <li> <code>[Prefix].Incongruent.bed</code>
-<img src="https://github.com/marabouboy/Assets/blob/main/FAULTY.png" alt="<-----ERROR----->Example of Nanopore long-read sequencing reads">
+<img src="https://github.com/marabouboy/FLAME/blob/main/Assets/FAULTY.png" alt="<-----ERROR----->Example of Nanopore long-read sequencing reads">
 </ul>
 </p>
 </details>
@@ -44,10 +44,10 @@ This file is mainly there if further independent analysis is required and the ra
 <li> The files will looks slightly different dependent on if one uses the <code>[Prefix].AnnotatedTrans.txt</code> or <code>[Prefix].IncongruentTrans.txt</code>.
 <ul> 
 <li> If one uses the <code>[Prefix].AnnotatedTrans.txt</code> then each element (line) represent the combination of exons, of which the specifications can be found within the <code>[Prefix].Reference.txt</code>:
-<img src="https://github.com/marabouboy/Assets/blob/main/ANNOTATEDTRANS.png" alt="<-----ERROR----->Example of translated annotated output">
+<img src="https://github.com/marabouboy/FLAME/blob/main/Assets/ANNOTATEDTRANS.png" alt="<-----ERROR----->Example of translated annotated output">
 <li> If one uses the <code>[Prefix].IncongruentTrans.txt</code> then each element (line) represent the combination of exons, with the exeption when there is a number range, e.g. <code>134465 - 134472</code>. <br>
 This represent the possible novel exon that does not conform with the established exons in the <code>[Prefix].Reference.txt</code>. 
-<img src="https://github.com/marabouboy/Assets/blob/main/INCONGRUENTTRANS.png" alt="<-----ERROR----->Example of translated incongruent output">
+<img src="https://github.com/marabouboy/FLAME/blob/main/Assets/INCONGRUENTTRANS.png" alt="<-----ERROR----->Example of translated incongruent output">
 </ul>
 </p>
 </details> 
@@ -59,7 +59,7 @@ This represent the possible novel exon that does not conform with the establishe
 <li> The files will looks slightly different dependent on if one uses the <code>[Prefix].QuantAnnotated.tsv</code> or <code>[Prefix].QuantIncongruent.tsv</code>.
 <ul> 
 <li> If one uses the <code>[Prefix].QuantAnnotated.tsv</code> then each element (line) represent a splice variant permutation:
-<img src="https://github.com/marabouboy/Assets/blob/main/ANNOTATEDTRANS.png" alt="<-----ERROR----->Example of translated annotated output">
+<img src="https://github.com/marabouboy/FLAME/blob/main/Assets/ANNOTATEDTRANS.png" alt="<-----ERROR----->Example of translated annotated output">
 <ul>
 <li> The first column will denote the quantification count in absolute numbers of the splice variant permutation.
 <li> The second column will denote the length of the splice variant permutation which is based on the <code>[Prefix].Reference.txt</code>.
@@ -69,7 +69,7 @@ This can then be translated with the <code>[Prefix].Reference.txt</code>.
 </ul>
 <li> If one uses the <code>[Prefix].QuantIncongruent.tsv</code> then the file is slightly more streamline as compared to its incongruent counterpart. <br> 
 Each element (line) represent the a splice variant permutation:
-<img src="https://github.com/marabouboy/Assets/blob/main/INCONGRUENTTRANS.png" alt="<-----ERROR----->Example of translated incongruent output">
+<img src="https://github.com/marabouboy/FLAME/blob/main/Assets/INCONGRUENTTRANS.png" alt="<-----ERROR----->Example of translated incongruent output">
 <ul>
 <li> The first column will denote the quantification count in absolute numbers of the splice variant permutation.
 <li> The second column will denote the isoform or the combination of exons that constitute the specific splice variant permutation. <br>
@@ -84,7 +84,7 @@ This represents the possible novel exon that does not conform with the establish
    <p>
 <ul>
 <li> This <code>[Prefix].PotentialSplice.tsv</code> is one of the main output files and central for the detection of possible novel exons and splice sites:
-<img src="https://github.com/marabouboy/Assets/blob/main/POTENTIALSPLICE.png" alt="<-----ERROR----->Example of Nanopore long-read aligned sequencing reads">
+<img src="https://github.com/marabouboy/FLAME/blob/main/Assets/POTENTIALSPLICE.png" alt="<-----ERROR----->Example of Nanopore long-read aligned sequencing reads">
 <ul>
 <li> The first column will denote the genomic/chromosomal position within your organism. <br>
 Do note that most of the position comes in sets of four positions, each increasing with the position with an increment of a single nucleotide. <br> 
@@ -113,14 +113,14 @@ Do note that this column will only be present if one also inputs the <a href="ht
    <p>
 <ul>
 <li> This <code>[Prefix].AdjacencyAnnotated.tsv</code> is the central for analyzing the exon connectivity of the sequencing reads that follow the established reference:
-<img src="https://github.com/marabouboy/Assets/blob/main/ADJACENCYANNOTATED1.png" alt="<-----ERROR----->Example of the Adjacency Matrix output, step 1"> 
+<img src="https://github.com/marabouboy/FLAME/blob/main/Assets/ADJACENCYANNOTATED1.png" alt="<-----ERROR----->Example of the Adjacency Matrix output, step 1"> 
 <ul>
 <li> The file generated is a large table (in .tsv format) where the column represent the exon donor site and the rows represent the exon acceptor site:
 </ul>
 <br>
 <li> This figure is the same table generated as above. <br>
 However, this version has the <code>[Prefix].Reference.tsv</code> added as well as having certain sections highlighted which I will go through chronologically:
-<img src="https://github.com/marabouboy/Assets/blob/main/ADJACENCYANNOTATED2.png" alt="<-----ERROR----->Example of the Adjacency Matrix output, step 2"> 
+<img src="https://github.com/marabouboy/FLAME/blob/main/Assets/ADJACENCYANNOTATED2.png" alt="<-----ERROR----->Example of the Adjacency Matrix output, step 2"> 
 <ol>
 <li> 1: Highlight 1 denotes the actual absolute numerical value of exon connectivity. <br>
 This example also happens to have the highest value out of any exon connections, (e.g. <strong>112184</strong>).
@@ -141,11 +141,11 @@ This example also happens to have the highest value out of any exon connections,
 <li> This section will be quite large as the manual determination of novel exons requires the use of two files, much in similar fashion as <code>[Prefix].AdjacencyAnnotated.tsv</code>. <br>
 However, where the annotation of exon connectivity is straightforward as the exons are already defined, the determination of novel exons requires a bit of decision making, dependent on multiple factors.
 <li> The original file will be a <code>.tsv</code>-file which one can open with MS Excel, google-docs, or however the user chooses to view matrices:
-<img src="https://github.com/marabouboy/Assets/blob/main/ADJACENCYINCONGRUENT1.png" alt="<-----ERROR----->Example of adjacency matrix for the incongruent reads, version 1, in .tsv format">
+<img src="https://github.com/marabouboy/FLAME/blob/main/Assets/ADJACENCYINCONGRUENT1.png" alt="<-----ERROR----->Example of adjacency matrix for the incongruent reads, version 1, in .tsv format">
 <li> Some things to take note of is that this matrix will be quite large with a maximum cell dimension size of 401x401 cells as that is the theoretical limit in how many splice site that will be suggested using the 1% threshold.
 <li> What I have selected is a cell with the value <strong>2939</strong>, meaning that 2939 long-read has these approximate genomic positions.
 <li> To highlight the selected section and the important elements:
-<img src="https://github.com/marabouboy/Assets/blob/main/ADJACENCYINCONGRUENT2.png" alt="<-----ERROR----->Example of adjacency matrix for the incongruent reads, version 2, in .tsv format">
+<img src="https://github.com/marabouboy/FLAME/blob/main/Assets/ADJACENCYINCONGRUENT2.png" alt="<-----ERROR----->Example of adjacency matrix for the incongruent reads, version 2, in .tsv format">
 <ul>
 <li> Highlight 1 denotes the selected cell with the aforementioned value of <strong>2939</strong>.
 <li> Highlight 2 denotes the splice donor position of the suggested novel exon (e.g. <strong>138392</strong>).
@@ -153,9 +153,9 @@ However, where the annotation of exon connectivity is straightforward as the exo
 <li> Highlight 4 denotes the section that will be cropped in order to more easily focus on the relevant section.
 </ul>
 <li> Lets take a closer look into the relevant section (Highlight 4)
-<img src="https://github.com/marabouboy/Assets/blob/main/ADJACENCYINCONGRUENT3.png" alt="<-----ERROR----->Example of adjacency matrix for the incongruent reads, version 3, in .tsv format">
+<img src="https://github.com/marabouboy/FLAME/blob/main/Assets/ADJACENCYINCONGRUENT3.png" alt="<-----ERROR----->Example of adjacency matrix for the incongruent reads, version 3, in .tsv format">
 <li> Lets add the <code>[Prefix].PotentialSplice.tsv</code> file for easier determination of suggested novel exon as well as highlight the relevant sections:
-<img src="https://github.com/marabouboy/Assets/blob/main/ADJACENCYINCONGRUENT4.png" alt="<-----ERROR----->Example of adjacency matrix for the incongruent reads, version 4, in .tsv format">
+<img src="https://github.com/marabouboy/FLAME/blob/main/Assets/ADJACENCYINCONGRUENT4.png" alt="<-----ERROR----->Example of adjacency matrix for the incongruent reads, version 4, in .tsv format">
 <ul>
 <li> Highlight 1 denotes all of the possible novel splice acceptor sites when using the selected (e.g. <strong>138392</strong>) splice donor site. <br>
 Note that there are multiple possible splice acceptor sites and this is what allows for the detection of more complex splicing patterns.
@@ -186,7 +186,7 @@ Note that this highlight also includes the adjacent dinucleotide signal as well 
    <p>
 <ul>
 <li> This output is optional as it requires the verbose (<code>--verbose</code>) flag option:
-<img src="https://github.com/marabouboy/Assets/blob/main/RAWRANGES.png" alt="<-----ERROR----->Example of Nanopore long-read aligned sequencing reads, in bed12 format">
+<img src="https://github.com/marabouboy/FLAME/blob/main/Assets/RAWRANGES.png" alt="<-----ERROR----->Example of Nanopore long-read aligned sequencing reads, in bed12 format">
 <li> This list is simply a list showing the genomic ranges at which a possible novel exon might exist.
 </ul>
 </p>
@@ -197,7 +197,7 @@ Note that this highlight also includes the adjacent dinucleotide signal as well 
    <p>
 <ul>
 <li> This output is optional as it requires both the input of short-read sequencing data (<a href="https://github.com/marabouboy/FLAME/wiki/Additional-files%3A-How-are-my-short-read-and-or-fasta-files-supposed-to-be-formatted-or-formulated%3F">Short-read sequencing</a>) as well as specifying the verbose (<code>--verbose</code>) flag option:
-<img src="https://github.com/marabouboy/Assets/blob/main/SHORTREADSPLICE.png" alt="<-----ERROR----->Example of Nanopore long-read aligned sequencing reads, in bed12 format">
+<img src="https://github.com/marabouboy/FLAME/blob/main/Assets/SHORTREADSPLICE.png" alt="<-----ERROR----->Example of Nanopore long-read aligned sequencing reads, in bed12 format">
 <ul>
 <li> The first column will denote the genomic position, in other words, where the in the genome the splice was found.
 <li> The second column will done the number of short-read sequencing reads containing a splice signal at that specific genomic location. <br> 
